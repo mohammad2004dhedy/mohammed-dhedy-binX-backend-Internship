@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj": {}
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj": {
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj",
+        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj",
         "projectName": "TypesAndControlFlow",
-        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj",
+        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day2\\TypesAndControlFlow\\TypesAndControlFlow.csproj",
         "packagesPath": "C:\\Users\\mhmdd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day2\\TypesAndControlFlow\\obj\\",
+        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day2\\TypesAndControlFlow\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mhmdd\\AppData\\Roaming\\NuGet\\NuGet.Config"

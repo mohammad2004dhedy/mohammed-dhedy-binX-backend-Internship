@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj": {}
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj": {
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj",
+        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj",
         "projectName": "TaskTrackerDomain",
-        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj",
+        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj",
         "packagesPath": "C:\\Users\\mhmdd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week1\\day3\\TaskTrackerDomain\\obj\\",
+        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mhmdd\\AppData\\Roaming\\NuGet\\NuGet.Config"

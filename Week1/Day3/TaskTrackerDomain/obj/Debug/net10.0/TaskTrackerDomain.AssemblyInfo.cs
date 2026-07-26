@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskTrackerDomain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ddc42e6c887f731aab4cbe0ccbf301e6a2ba68c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f8106598b83b395ca3ee3d3ecd153f44c834ebf")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskTrackerDomain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskTrackerDomain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
