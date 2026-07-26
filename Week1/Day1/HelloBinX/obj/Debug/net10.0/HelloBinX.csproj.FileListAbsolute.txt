@@ -1,0 +1,14 @@
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\bin\Debug\net10.0\HelloBinX.exe
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\bin\Debug\net10.0\HelloBinX.deps.json
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\bin\Debug\net10.0\HelloBinX.runtimeconfig.json
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\bin\Debug\net10.0\HelloBinX.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\bin\Debug\net10.0\HelloBinX.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.AssemblyInfoInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.AssemblyInfo.cs
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.csproj.CoreCompileInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\refint\HelloBinX.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\HelloBinX.genruntimeconfig.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\Week1\Day1\HelloBinX\obj\Debug\net10.0\ref\HelloBinX.dll
