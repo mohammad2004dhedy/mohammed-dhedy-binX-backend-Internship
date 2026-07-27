@@ -1,0 +1,15 @@
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\bin\Debug\net10.0\AdvancedLinQ.exe
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\bin\Debug\net10.0\AdvancedLinQ.deps.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\bin\Debug\net10.0\AdvancedLinQ.runtimeconfig.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\bin\Debug\net10.0\AdvancedLinQ.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\bin\Debug\net10.0\AdvancedLinQ.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.AssemblyInfoInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.AssemblyInfo.cs
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.csproj.CoreCompileInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.sourcelink.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\refint\AdvancedLinQ.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\AdvancedLinQ.genruntimeconfig.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day2\AdvancedLinQ\obj\Debug\net10.0\ref\AdvancedLinQ.dll
