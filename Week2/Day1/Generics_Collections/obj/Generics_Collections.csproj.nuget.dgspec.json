@@ -1,7 +1,7 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj": {}
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj": {}
   },
   "projects": {
     "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week1\\Day3\\TaskTrackerDomain\\TaskTrackerDomain.csproj": {
@@ -339,14 +339,14 @@
         }
       }
     },
-    "c:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj": {
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj",
+        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj",
         "projectName": "Generics_Collections",
-        "projectPath": "c:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj",
+        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\Generics_Collections.csproj",
         "packagesPath": "C:\\Users\\mhmdd\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\obj\\",
+        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day1\\Generics_Collections\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mhmdd\\AppData\\Roaming\\NuGet\\NuGet.Config"

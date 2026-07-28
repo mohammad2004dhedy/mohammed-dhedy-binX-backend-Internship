@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day2\\AdvancedLinQ\\AdvancedLinQ.csproj": {}
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day2\\AdvancedLinQ\\AdvancedLinQ.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day2\\AdvancedLinQ\\AdvancedLinQ.csproj": {
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day2\\AdvancedLinQ\\AdvancedLinQ.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day2\\AdvancedLinQ\\AdvancedLinQ.csproj",
+        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day2\\AdvancedLinQ\\AdvancedLinQ.csproj",
         "projectName": "AdvancedLinQ",
-        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day2\\AdvancedLinQ\\AdvancedLinQ.csproj",
+        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day2\\AdvancedLinQ\\AdvancedLinQ.csproj",
         "packagesPath": "C:\\Users\\mhmdd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day2\\AdvancedLinQ\\obj\\",
+        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day2\\AdvancedLinQ\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mhmdd\\AppData\\Roaming\\NuGet\\NuGet.Config"
