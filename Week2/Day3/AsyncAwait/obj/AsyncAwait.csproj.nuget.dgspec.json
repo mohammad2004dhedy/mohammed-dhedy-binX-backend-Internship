@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day3\\AsyncAwait\\AsyncAwait.csproj": {}
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day3\\AsyncAwait\\AsyncAwait.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day3\\AsyncAwait\\AsyncAwait.csproj": {
+    "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day3\\AsyncAwait\\AsyncAwait.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day3\\AsyncAwait\\AsyncAwait.csproj",
+        "projectUniqueName": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day3\\AsyncAwait\\AsyncAwait.csproj",
         "projectName": "AsyncAwait",
-        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day3\\AsyncAwait\\AsyncAwait.csproj",
+        "projectPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day3\\AsyncAwait\\AsyncAwait.csproj",
         "packagesPath": "C:\\Users\\mhmdd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\week2\\day3\\AsyncAwait\\obj\\",
+        "outputPath": "C:\\Users\\mhmdd\\Desktop\\4th year\\BinX\\Week2\\Day3\\AsyncAwait\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mhmdd\\AppData\\Roaming\\NuGet\\NuGet.Config"
