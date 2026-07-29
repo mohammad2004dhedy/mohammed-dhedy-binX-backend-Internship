@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdvancedLinQ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+828957ed5906893a7974c0bc58b7a7bb7bfb3145")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4bc1e688d972f5e08d458eac5bbd29a9d106dd7")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdvancedLinQ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdvancedLinQ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
