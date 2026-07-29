@@ -1,0 +1,15 @@
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\bin\Debug\net10.0\AsyncAwait.exe
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\bin\Debug\net10.0\AsyncAwait.deps.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\bin\Debug\net10.0\AsyncAwait.runtimeconfig.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\bin\Debug\net10.0\AsyncAwait.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\bin\Debug\net10.0\AsyncAwait.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.AssemblyInfoInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.AssemblyInfo.cs
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.csproj.CoreCompileInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.sourcelink.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\refint\AsyncAwait.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\AsyncAwait.genruntimeconfig.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week2\day3\AsyncAwait\obj\Debug\net10.0\ref\AsyncAwait.dll
