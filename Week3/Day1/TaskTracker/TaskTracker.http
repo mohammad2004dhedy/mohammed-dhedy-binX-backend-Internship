@@ -1,0 +1,67 @@
+@TaskTracker_HostAddress = http://localhost:5015
+
+### Get all tasks - 200 OK
+GET {{TaskTracker_HostAddress}}/api/v1/tasks
+Accept: application/json
+
+### Get one task - 200 OK
+GET {{TaskTracker_HostAddress}}/api/v1/tasks/1
+Accept: application/json
+
+### Get a missing task - 404 Not Found
+GET {{TaskTracker_HostAddress}}/api/v1/tasks/100
+Accept: application/json
+
+### Create a task - 201 Created
+POST {{TaskTracker_HostAddress}}/api/v1/tasks
+Content-Type: application/json
+
+{
+  "title": "Finish Day 1 tasks",
+  "isCompleted": false,
+  "userId": 1
+}
+
+### Create a task with an empty title - 400 Bad Request
+POST {{TaskTracker_HostAddress}}/api/v1/tasks
+Content-Type: application/json
+
+{
+  "title": "",
+  "isCompleted": false,
+  "userId": 1
+}
+
+### Update a task - 200 OK
+PUT {{TaskTracker_HostAddress}}/api/v1/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Study REST APIs and status codes",
+  "isCompleted": true,
+  "userId": 1
+}
+
+### Update a missing task - 404 Not Found
+PUT {{TaskTracker_HostAddress}}/api/v1/tasks/100
+Content-Type: application/json
+
+{
+  "title": "Missing task",
+  "isCompleted": false,
+  "userId": 1
+}
+
+### Delete a task - 204 No Content
+DELETE {{TaskTracker_HostAddress}}/api/v1/tasks/3
+
+### Delete a missing task - 404 Not Found
+DELETE {{TaskTracker_HostAddress}}/api/v1/tasks/100
+
+### Get the tasks owned by one user - 200 OK
+GET {{TaskTracker_HostAddress}}/api/v1/users/1/tasks
+Accept: application/json
+
+### Get tasks for a missing user - 404 Not Found
+GET {{TaskTracker_HostAddress}}/api/v1/users/100/tasks
+Accept: application/json
