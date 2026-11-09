@@ -1,0 +1,15 @@
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\bin\Debug\net10.0\TypesAndControlFlow.exe
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\bin\Debug\net10.0\TypesAndControlFlow.deps.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\bin\Debug\net10.0\TypesAndControlFlow.runtimeconfig.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\bin\Debug\net10.0\TypesAndControlFlow.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\bin\Debug\net10.0\TypesAndControlFlow.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.AssemblyInfoInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.AssemblyInfo.cs
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.csproj.CoreCompileInputs.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.sourcelink.json
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\refint\TypesAndControlFlow.dll
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.pdb
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\TypesAndControlFlow.genruntimeconfig.cache
+C:\Users\mhmdd\Desktop\4th year\BinX\week1\day2\TypesAndControlFlow\obj\Debug\net10.0\ref\TypesAndControlFlow.dll
